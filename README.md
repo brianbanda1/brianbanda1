@@ -1,46 +1,48 @@
-Brian Banda
+# Brian Banda
 
-Economist | Credit Risk & Data Analytics Professional
+**Economist | Credit Risk & Data Analytics Professional**
 
 I am an Economics graduate with professional experience in credit risk assessment, portfolio management, collections and financial services.
 
-My interests lie in using data analysis to understand financial performance, assess credit risk, monitor portfolio quality and support evidence-based business decisions.
+My work has involved assessing credit applications, reviewing lending decisions, monitoring portfolio quality and supporting risk management processes. I am particularly interested in applying data analytics to financial performance, credit risk and business decision-making.
 
-I am building practical analytical projects to strengthen my capabilities in data analysis, business intelligence and financial modelling.
+I am developing a portfolio of independent analytical projects to demonstrate practical skills in data analysis, business intelligence and financial modelling.
 
-Technical Skills
+## Technical Skills
 
-- Data Analysis: Microsoft Excel, SQL, Stata
-- Business Intelligence: Microsoft Power BI, DAX
-- Econometrics: EViews, Gretl
-- Currently Developing: Python for data analysis
+- **Data Analysis:** Microsoft Excel, SQL, Stata
+- **Business Intelligence:** Microsoft Power BI, DAX
+- **Econometrics:** EViews, Gretl
+- **Currently Developing:** Python for data analysis
 
-Areas of Interest
+## Areas of Interest
 
 - Credit Risk and Portfolio Analytics
 - Financial Performance Analysis
-- Loan Portfolio Monitoring
+- Risk Management and Portfolio Monitoring
 - Business Intelligence and Reporting
 - Economic and Financial Research
 
-Featured Projects
+## Featured Projects
 
-Credit Risk Portfolio Analysis (In Progress)
+### Credit Risk Portfolio Analysis
 
-A data-cleaning audit and default risk segmentation of a public loan dataset using SQL and Power BI.
+A practical credit risk analytics project involving data cleaning, data quality checks, SQL-based portfolio segmentation and Power BI visualisation.
 
-Bliss Enterprise – Financial Analysis Dashboard
+[View Project](https://github.com/brianbanda1/credit-risk-portfolio-analysis)
 
-An interactive Power BI practice project exploring sales, profitability, discounts and business performance using sample data.
+### Bliss Enterprise – Financial Analysis Dashboard
 
-"View Project" (https://github.com/brianbanda1/Bliss-Enterprise-Financial-Analysis-Report-Dashboard)
+An interactive Power BI practice project analysing sales performance, profitability, discounts and business trends using sample business data.
 
-Currently Working On
+[View Project](https://github.com/brianbanda1/Bliss-Enterprise-Financial-Analysis-Report-Dashboard)
 
-- Developing independent SQL and Power BI projects.
-- Strengthening Python and statistical analysis skills.
+## Currently Working On
+
+- Developing independent SQL and Power BI analytical projects.
+- Strengthening Python and statistical analysis capabilities.
 - Exploring the relationship between financial literacy, borrowing behaviour and over-indebtedness.
 
-Connect With Me
+## Connect With Me
 
-- "LinkedIn" (https://linkedin.com/in/brian-banda-296233128)
+[LinkedIn](https://linkedin.com/in/brianbanda-296233128) | [GitHub](https://github.com/brianbanda1)
